@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101812">
+<meta name="description" content="Timber Incremental community progression guide — upgrades, runes, prestige and more.">
+<title>Timber Incremental — Progression Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d120f;--panel:#141c17;--panel2:#19231c;--line:#29372d;--text:#e9f1e9;--muted:#9aab9d;--green:#9bd67a;--lime:#c0ed8c;--gold:#e5c779;--blue:#8dc8dc;--red:#e58b78;--side:260px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:radial-gradient(ellipse at 70% -15%,#203b27 0,transparent 42%),var(--bg);color:var(--text);font:15px 'DM Sans',sans-serif;line-height:1.65}
+a{color:var(--green);text-decoration:none}a:hover{color:var(--lime)}button,input{font:inherit}
+.top{height:68px;position:sticky;top:0;z-index:20;background:#0d120feF;backdrop-filter:blur(16px);border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 28px;gap:22px}
+.brand{display:flex;align-items:center;gap:11px;min-width:230px;font:700 17px 'Space Grotesk';letter-spacing:-.4px}.logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,#b7e88b,#548d4b);display:grid;place-items:center;color:#142015;font-size:20px;box-shadow:0 5px 20px #9bd67a25}
+.toplinks{display:flex;gap:22px;color:var(--muted);font-size:13px}.toplinks a{color:inherit}.toplinks a:hover{color:var(--text)}
+.search{margin-left:auto;position:relative;width:min(310px,32vw)}.search input{width:100%;background:#172119;border:1px solid var(--line);border-radius:10px;padding:10px 14px 10px 36px;color:var(--text);outline:none}.search input:focus{border-color:#719b62}.search span{position:absolute;left:12px;top:8px;color:var(--muted)}
+.layout{display:grid;grid-template-columns:var(--side) minmax(0,850px) 210px;gap:38px;max-width:1450px;margin:auto;padding:30px 28px}
+.sidebar{position:sticky;top:92px;align-self:start;max-height:calc(100vh - 112px);overflow:auto;padding-right:8px}.side-label{font:700 10px 'Space Grotesk';color:#718275;letter-spacing:1.5px;margin:17px 0 8px 11px}.nav a{display:flex;align-items:center;gap:10px;padding:8px 11px;color:#aab8ac;border-radius:8px;font-size:13px;margin:2px 0}.nav a:hover,.nav a.active{background:#1b2a1e;color:var(--lime)}.nav .ico{width:18px;text-align:center}
+main{min-width:0}.crumb{font-size:12px;color:#819184;margin:4px 0 16px}.hero{padding:34px;border:1px solid #344638;border-radius:18px;background:linear-gradient(115deg,#1d3020dd,#17221bdd),radial-gradient(circle at 90% 20%,#527a3b55,transparent 40%);position:relative;overflow:hidden}.hero:after{content:"🌲";position:absolute;right:35px;bottom:-28px;font-size:150px;opacity:.13;filter:grayscale(.4)}.eyebrow{color:var(--green);font:700 11px 'Space Grotesk';letter-spacing:1.7px;text-transform:uppercase}.hero h1{font:700 clamp(30px,5vw,46px) 'Space Grotesk';letter-spacing:-1.6px;line-height:1.12;margin:12px 0}.hero p{color:#b6c7b7;max-width:580px;margin:0 0 22px}.pills{display:flex;gap:8px;flex-wrap:wrap}.pill{font-size:11px;padding:5px 9px;border-radius:6px;border:1px solid #49634a;color:#c5dfb8;background:#25372788}.meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:22px;color:#91a392;font-size:12px}
+.notice{margin:20px 0;padding:13px 15px;border:1px solid #665b35;background:#292619;border-radius:10px;color:#d9c991;font-size:13px}.notice strong{color:#f0d98e}
+h2{font:700 25px 'Space Grotesk';letter-spacing:-.5px;margin:38px 0 12px;display:flex;align-items:center;gap:10px}h3{font:600 17px 'Space Grotesk';margin:0 0 8px}p{color:#b4c0b6}.lead{font-size:15px;color:#b8c6ba}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:17px 0}.card{background:linear-gradient(145deg,#18231b,#141b16);border:1px solid var(--line);border-radius:13px;padding:17px}.card .symbol{font-size:24px;margin-bottom:8px}.card p{font-size:13px;margin:4px 0 0}.tag{display:inline-block;font-size:10px;text-transform:uppercase;letter-spacing:.8px;color:#9bd67a;margin-bottom:7px}
+.steps{counter-reset:step;display:grid;gap:10px;margin:16px 0}.step{display:grid;grid-template-columns:35px 1fr;gap:12px;padding:15px;background:#151e18;border:1px solid var(--line);border-radius:12px}.num{width:30px;height:30px;border-radius:9px;background:#293d2a;color:var(--lime);display:grid;place-items:center;font:700 13px 'Space Grotesk'}.step p{font-size:13px;margin:3px 0 0}
+.checklist{display:grid;gap:8px;margin:14px 0}.check{display:flex;gap:11px;align-items:flex-start;padding:11px 13px;border:1px solid var(--line);background:#141c17;border-radius:9px;color:#bdc9bf;font-size:13px;cursor:pointer}.check input{accent-color:#9bd67a;margin-top:4px}.check:has(input:checked){color:#75877a;text-decoration:line-through;background:#111813}
+.progress{height:7px;background:#263329;border-radius:10px;overflow:hidden;margin:12px 0 6px}.progress div{height:100%;width:0;background:linear-gradient(90deg,#6eaa5e,#c0ed8c);transition:width .2s}.progress-caption{font-size:11px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:14px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}th{text-align:left;color:#cde2c6;background:#1d2b20;font-weight:600}td,th{padding:11px 13px;border-bottom:1px solid var(--line)}td{color:#b7c4b9}tr:last-child td{border-bottom:0}
+.right{position:sticky;top:100px;align-self:start;color:#93a294;font-size:12px}.rightbox{border-left:1px solid var(--line);padding-left:17px}.right a{display:block;color:#9eafa0;padding:5px 0}.right a:hover{color:var(--green)}.right strong{display:block;color:#d9e5d9;margin-bottom:8px}
+.search-results{display:none;position:absolute;top:44px;left:0;right:0;background:#1a261d;border:1px solid var(--line);border-radius:10px;padding:8px;z-index:30;box-shadow:0 12px 35px #0008}.search-results a{display:block;padding:8px;color:#dce8dd;border-radius:6px;font-size:12px}.search-results a:hover{background:#2b3d2c}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:25px 0;color:#829184;font-size:12px}.mobile-menu{display:none;background:none;color:var(--text);border:0;font-size:22px}
+@media(max-width:1100px){.layout{grid-template-columns:220px minmax(0,850px);max-width:1100px}.right{display:none}}
+@media(max-width:760px){.top{padding:0 15px;gap:10px}.brand{min-width:0;font-size:15px}.toplinks{display:none}.mobile-menu{display:block}.search{width:auto;flex:1}.layout{display:block;padding:20px 15px}.sidebar{display:none;position:fixed;z-index:30;top:68px;left:0;bottom:0;width:270px;max-height:none;background:#111a14;padding:18px;border-right:1px solid var(--line)}.sidebar.open{display:block}.hero{padding:25px 21px}.hero:after{right:4px;font-size:105px}.cards{grid-template-columns:1fr}h2{font-size:22px}}
+
+.code-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;background:#141c17;border:1px solid var(--line);border-radius:9px;margin:8px 0}
+.code-row code{font:600 13px ui-monospace,SFMono-Regular,Consolas,monospace;color:#d9e8d7;overflow-wrap:anywhere}
+.copy-btn{border:1px solid #49634a;background:#223326;color:var(--lime);border-radius:7px;padding:7px 11px;font-size:12px;cursor:pointer;white-space:nowrap}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin:14px 0}
+.table-wrap table{margin:0;min-width:720px;border:0}.table-wrap td{vertical-align:top}
+@media(max-width:600px){.code-row{align-items:flex-start}.copy-btn{padding:6px 8px}}
+</style></head>
+<body>
+<header class="top">
+<button class="mobile-menu" id="menu" aria-label="Open menu">☰</button>
+<a class="brand" href="#"><span class="logo">🪓</span><span>Timber <span style="color:var(--green)">Incremental</span></span></a>
+<nav class="toplinks"><a href="#guide">Guide</a><a href="#systems">Game systems</a><a href="#checklist">Checklist</a></nav>
+<div class="search"><span>⌕</span><input id="search" placeholder="Search the guide…" autocomplete="off"><div class="search-results" id="results"></div></div>
+</header>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+<div class="side-label">GETTING STARTED</div><nav class="nav">
+<a href="#overview" class="active"><span class="ico">⌂</span>Overview</a><a href="#first-steps"><span class="ico">🌱</span>First steps</a><a href="#wood"><span class="ico">🪵</span>Wood & gathering</a>
+</nav>
+<div class="side-label">PROGRESSION</div><nav class="nav">
+<a href="#upgrades"><span class="ico">⚡</span>Upgrades</a><a href="#runes"><span class="ico">🍀</span>Runes</a><a href="#prestige-details"><span class="ico">🔥</span>Prestige</a><a href="#gears"><span class="ico">⚙️</span>Gears</a><a href="#factory"><span class="ico">🏭</span>Factory</a><a href="#tiers"><span class="ico">🏆</span>Tiers</a><a href="#atom"><span class="ico">⚛️</span>Atom</a><a href="#space"><span class="ico">🚀</span>Space</a><a href="#strategy"><span class="ico">📈</span>Progression strategy</a>
+</nav>
+<div class="side-label">REFERENCE</div><nav class="nav">
+<a href="#checklist"><span class="ico">☑</span>Progress checklist</a><a href="#codes"><span class="ico">🎟️</span>Codes</a><a href="#faq"><span class="ico">❔</span>FAQ</a><a href="#contribute"><span class="ico">✎</span>Contribute</a>
+</nav>
+</aside>
+<main>
+<div class="crumb">Community Wiki&nbsp; / &nbsp;Progression&nbsp; / &nbsp;Guide</div>
+<section class="hero" id="overview">
+<div class="eyebrow">COMMUNITY PROGRESSION GUIDE</div><h1>Timber Incremental<br><span style="color:var(--green)">Progression Guide</span></h1>
+<p>Your starting point for becoming the ultimate lumberjack. Learn the core systems, build your wood income, improve your runes and push through prestige.</p>
+<div class="pills"><span class="pill">🌳 Wood</span><span class="pill">⚡ Upgrades</span><span class="pill">🍀 Runes</span><span class="pill">🔥 Prestige</span></div>
+<div class="meta"><span>📖 Beginner → Endgame</span><span>🌐 English</span><span>🛠 Community maintained</span></div>
+</section>
+<div class="notice"><strong>⚠️ Community guide in progress.</strong> Exact costs, unlock requirements, upgrade names and optimal routes are intentionally not guessed. Help verify the details in-game before treating a strategy as definitive.</div>
+
+<section id="guide"><h2>🌱 How progression works</h2><p class="lead">Timber Incremental is built around a simple loop: gather Wood, invest in upgrades, improve your Rune setup and use Prestige to unlock further progression.</p>
+<div class="cards" id="systems">
+<div class="card"><div class="symbol">🪵</div><span class="tag">Core resource</span><h3>Gather Wood</h3><p>Chop trees to generate the resource used to power your early progression.</p></div>
+<div class="card" id="upgrades"><div class="symbol">⚡</div><span class="tag">Power growth</span><h3>Buy Upgrades</h3><p>Spend your resources on upgrades that make gathering more effective.</p></div>
+<div class="card" id="runes"><div class="symbol">🍀</div><span class="tag">Random rewards</span><h3>Roll & level Runes</h3><p>Use the Rune system to obtain bonuses. Improve your Rune setup as you progress.</p></div>
+<div class="card" id="prestige"><div class="symbol">🔥</div><span class="tag">Long-term progress</span><h3>Prestige</h3><p>Reset through the Prestige mechanic to access additional progression and new content.</p></div>
+</div></section>
+
+<section id="first-steps"><h2>🧭 First steps</h2><p>Start by learning the basic loop. These goals are safe starting recommendations; specific unlock thresholds may change with game updates.</p>
+<div class="steps">
+<div class="step"><div class="num">1</div><div><h3>Start gathering Wood</h3><p>Chop the available trees and get familiar with how Wood is earned.</p></div></div>
+<div class="step"><div class="num">2</div><div><h3>Check the Upgrade menu</h3><p>Review the available upgrades and prioritize improvements that increase your Wood generation.</p></div></div>
+<div class="step"><div class="num">3</div><div><h3>Explore Runes</h3><p>Try rolling Runes and learn how their bonuses and leveling work.</p></div></div>
+<div class="step"><div class="num">4</div><div><h3>Work toward your first Prestige</h3><p>Read the in-game Prestige requirements and decide when the reset is worthwhile.</p></div></div>
+</div></section>
+
+<section id="wood"><h2>🪵 Wood & gathering</h2><p>Wood is the foundation of the progression loop. Your early focus should be to increase how efficiently you can collect it.</p>
+<div class="card"><span class="tag">Practical tip</span><h3>Invest with a purpose</h3><p>When comparing upgrades, consider whether they improve Wood earned per action, gathering speed, or another multiplier. Compare the actual in-game values rather than relying on an outdated tier list.</p></div>
+</section>
+
+<section><h2>⚡ Upgrade priorities</h2><p>Upgrade names, costs and effects should be added from verified in-game information. Until then, use this framework to evaluate purchases.</p>
+<table><thead><tr><th>Priority</th><th>What to look for</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td><span style="color:var(--green)">High</span></td><td>Direct Wood generation boosts</td><td>Improves your main resource loop.</td></tr>
+<tr><td><span style="color:var(--gold)">Situational</span></td><td>Speed or efficiency boosts</td><td>Value depends on your current setup.</td></tr>
+<tr><td><span style="color:var(--blue)">Compare</span></td><td>Expensive long-term upgrades</td><td>Check the payback before spending.</td></tr>
+</tbody></table>
+</section>
+
+<section><h2>🍀 Rune progression</h2><p>Runes are another major progression system. Roll for Runes, compare their effects and level up the ones that best support your current goal.</p>
+<div class="cards"><div class="card"><span class="tag">Step 01</span><h3>Roll</h3><p>Use the Rune rolling system to discover available bonuses.</p></div><div class="card"><span class="tag">Step 02</span><h3>Compare</h3><p>Check each Rune's actual effect and decide which bonuses help your build.</p></div><div class="card"><span class="tag">Step 03</span><h3>Level up</h3><p>Invest in useful Runes and observe how the bonus changes.</p></div><div class="card"><span class="tag">Step 04</span><h3>Optimize</h3><p>Revisit your setup as new content and stronger options become available.</p></div></div>
+</section>
+
+
+<section id="prestige-details"><h2>🔥 Prestige progression</h2>
+<p>Prestige resets are a major part of long-term progression. This table records the listed costs, multipliers and unlocks for each Prestige level.</p>
+<div class="table-wrap"><table><thead><tr><th>Prestige</th><th>Cost</th><th>Rewards</th><th>Unlocks / Keeps</th></tr></thead><tbody>
+<tr><td><strong>Prestige 1</strong></td><td>1M Wood</td><td>×3 Wood<br>×2 RP<br>×1.5 Gems</td><td>Unlocks: Perks and Apples</td></tr>
+<tr><td><strong>Prestige 2</strong></td><td>1B Wood</td><td>×30 Wood<br>×10 RP<br>×2 Apples<br>×2.25 Gems</td><td>Unlocks: Sawmill, Plank Rune and Axes</td></tr>
+<tr><td><strong>Prestige 3</strong></td><td>10Qn Wood</td><td>×750 Wood<br>×100 RP<br>×6 Apples<br>×4.5 Gems<br>×2 Planks</td><td>Unlocks: Upgrade Tree and Cubes<br>Keeps: Perks</td></tr>
+<tr><td><strong>Prestige 4</strong></td><td>100UDe Wood</td><td>×37.5k Wood<br>×1.5k RP<br>×30 Apples<br>×9 Gems<br>×8 Planks<br>×2 Cubes<br>×1.5 Spheres</td><td>Unlocks: Upgrade Tree and Cubes<br>Keeps: Axe</td></tr>
+<tr><td><strong>Prestige 5</strong></td><td>10Qn Wood</td><td>×750 Wood<br>×100 RP<br>×6 Apples<br>×4.5 Gems<br>×2 Planks</td><td>Unlocks: Upgrade Tree and Cubes</td></tr>
+<tr><td><strong>Prestige 6</strong></td><td>10Qn Wood</td><td>×750 Wood<br>×100 RP<br>×6 Apples<br>×4.5 Gems<br>×2 Planks</td><td>Unlocks: Upgrade Tree and Cubes</td></tr>
+<tr><td><strong>Prestige 7</strong></td><td>10Qn Wood</td><td>×750 Wood<br>×100 RP<br>×6 Apples<br>×4.5 Gems<br>×2 Planks</td><td>Unlocks: Upgrade Tree and Cubes</td></tr>
+<tr><td><strong>Prestige 8</strong></td><td>10Qn Wood</td><td>×750 Wood<br>×100 RP<br>×6 Apples<br>×4.5 Gems<br>×2 Planks</td><td>Unlocks: Upgrade Tree and Cubes</td></tr>
+</tbody></table></div><p class="progress-caption">Values shown as supplied. Confirm them in-game after major updates.</p></section>
+<section id="gears"><h2>⚙️ Gears</h2><p>Progression rework: Gears are a progression category. Gear types, costs, effects and unlock requirements will be added when verified.</p></section>
+<section id="factory"><h2>🏭 Factory</h2><p>Progression rework: Factory is a progression category. Add its production mechanics, recipes, upgrades and unlock requirements here.</p></section>
+<section id="tiers"><h2>🏆 Tiers</h2><p>Progression rework: Tiers are part of the progression guide. Add tier names, requirements and rewards as they are confirmed in-game.</p></section>
+<section id="atom"><h2>⚛️ Atom</h2><p>Progression rework: Atom is a progression category. Its mechanics, resources and upgrades can be documented here.</p></section>
+<section id="space"><h2>🚀 Space</h2><p>Progression rework: Space is a progression category. Add its unlock path, areas, features and rewards here.</p></section>
+<section id="strategy"><h2>📈 Progression strategy</h2><p>There is no verified universal best route published in this starter guide yet. Use these principles while the community fills in exact numbers:</p>
+<ul style="color:#b7c4b9;padding-left:22px"><li>Keep your Wood generation moving forward before spending heavily on optional systems.</li><li>Compare upgrade costs against the increase they provide.</li><li>Do not assume every Prestige is immediately beneficial; read its reset details first.</li><li>Re-check Rune bonuses after major upgrades or new unlocks.</li><li>Expect the optimal route to change when the game receives balance updates.</li></ul>
+</section>
+
+<section id="checklist"><h2>☑ Progress checklist</h2><p>Tick off your milestones as you play. Your checklist is saved in this browser on this device.</p><div class="progress"><div id="bar"></div></div><div class="progress-caption" id="count">0 of 8 milestones completed</div>
+<div class="checklist">
+<label class="check"><input type="checkbox"> I have learned the basic Wood gathering loop.</label>
+<label class="check"><input type="checkbox"> I have opened and reviewed the Upgrade menu.</label>
+<label class="check"><input type="checkbox"> I have purchased my first useful upgrades.</label>
+<label class="check"><input type="checkbox"> I have unlocked or tried the Rune system.</label>
+<label class="check"><input type="checkbox"> I understand how Rune leveling works.</label>
+<label class="check"><input type="checkbox"> I have reviewed the Prestige requirements.</label>
+<label class="check"><input type="checkbox"> I have completed my first Prestige.</label>
+<label class="check"><input type="checkbox"> I have reviewed my build after unlocking new content.</label>
+</div></section>
+
+<section id="codes"><h2>🎟️ Codes</h2><p>Redeem these codes in-game while they are active. Codes may expire or become case-sensitive after updates.</p><h3>Community code</h3><div class="code-row"><code>HADF-2FAE-89M2-67GG</code><button class="copy-btn" data-copy="HADF-2FAE-89M2-67GG">Copy code</button></div><h3 style="margin-top:22px">Other codes</h3><div class="code-row"><code>Release</code><button class="copy-btn" data-copy="Release">Copy code</button></div><div class="code-row"><code>Thanks4Playing</code><button class="copy-btn" data-copy="Thanks4Playing">Copy code</button></div><div class="code-row"><code>Sub2laytnRBX</code><button class="copy-btn" data-copy="Sub2laytnRBX">Copy code</button></div><div class="code-row"><code>UPD1</code><button class="copy-btn" data-copy="UPD1">Copy code</button></div><div class="code-row"><code>MINIUPDATE</code><button class="copy-btn" data-copy="MINIUPDATE">Copy code</button></div><div class="code-row"><code>SPACE</code><button class="copy-btn" data-copy="SPACE">Copy code</button></div></section><section id="faq"><h2>❔ Frequently asked questions</h2>
+<div class="card"><h3>How do I get Auto Cut?</h3><p>Join the <a href="https://www.roblox.com/communities/6730458" target="_blank" rel="noopener noreferrer">Timber Incremental Roblox group</a> for Auto Cut.</p></div><div class="card" style="margin-top:10px"><h3>What should I focus on first?</h3><p>Start with Wood gathering and upgrades that improve your resource generation. Then explore Runes and Prestige as they become available.</p></div>
+<div class="card" style="margin-top:10px"><h3>Should I Prestige as soon as it unlocks?</h3><p>Not necessarily. Check what resets, what you gain and whether the permanent benefit is worth the temporary loss of progress.</p></div>
+<div class="card" style="margin-top:10px"><h3>Are exact upgrade costs listed?</h3><p>Not yet. This version avoids publishing unverified numbers. Add confirmed values as the community tests them.</p></div>
+</section>
+
+<section id="contribute"><h2>✎ Help improve this guide</h2><p>This is a community starter guide. To turn it into a complete walkthrough, add verified screenshots, exact upgrade costs, Rune odds and effects, Prestige rewards, unlock conditions and the best progression route for each stage.</p><div class="notice"><strong>Want to contribute?</strong> Edit the page source in <code>index.html</code> or fork the project and submit your verified findings. Keep a note of the game version/update date for every numeric value.</div></section>
+<footer>Timber Incremental Guide · Fan-made community resource · Not affiliated with Roblox or the game developers.<br>Game information can change with updates. Always verify current values in-game.</footer>
+</main>
+<aside class="right"><div class="rightbox"><strong>ON THIS PAGE</strong><a href="#overview">Overview</a><a href="#first-steps">First steps</a><a href="#wood">Wood & gathering</a><a href="#upgrades">Upgrades</a><a href="#runes">Runes</a><a href="#prestige-details">Prestige</a><a href="#gears">Gears</a><a href="#factory">Factory</a><a href="#tiers">Tiers</a><a href="#atom">Atom</a><a href="#space">Space</a><a href="#strategy">Strategy</a><a href="#checklist">Checklist</a><a href="#codes">Codes</a><a href="#faq">FAQ</a></div></aside>
+</div>
+<script>
+const checks=[...document.querySelectorAll('.check input')];
+const saved=JSON.parse(localStorage.getItem('timber-guide-checks')||'[]');
+checks.forEach((c,i)=>{c.checked=!!saved[i];c.addEventListener('change',update)});
+function update(){const values=checks.map(c=>c.checked);localStorage.setItem('timber-guide-checks',JSON.stringify(values));const n=values.filter(Boolean).length;document.getElementById('bar').style.width=(n/checks.length*100)+'%';document.getElementById('count').textContent=`${n} of ${checks.length} milestones completed`}
+update();
+document.querySelectorAll('[data-copy]').forEach(btn=>btn.addEventListener('click',async()=>{
+ const value=btn.dataset.copy;
+ try{await navigator.clipboard.writeText(value);btn.textContent='Copied!';}
+ catch(e){btn.textContent=value;}
+ setTimeout(()=>btn.textContent='Copy code',1400);
+}));
+document.getElementById('menu').addEventListener('click',()=>document.getElementById('sidebar').classList.toggle('open'));
+document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>{document.querySelectorAll('.nav a').forEach(x=>x.classList.remove('active'));a.classList.add('active');document.getElementById('sidebar').classList.remove('open')}));
+const search=document.getElementById('search'),results=document.getElementById('results');
+const sections=[...document.querySelectorAll('main section[id], main div[id]')].filter(s=>s.id);
+search.addEventListener('input',()=>{const q=search.value.toLowerCase().trim();results.innerHTML='';if(!q){results.style.display='none';return}const matches=sections.filter(s=>(s.innerText||'').toLowerCase().includes(q)).slice(0,7);matches.forEach(s=>{const a=document.createElement('a');a.href='#'+s.id;a.textContent=(s.querySelector('h1,h2,h3')?.innerText||s.id);a.onclick=()=>results.style.display='none';results.appendChild(a)});results.style.display=matches.length?'block':'none'});
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))results.style.display='none'});
+</script></body></html>
