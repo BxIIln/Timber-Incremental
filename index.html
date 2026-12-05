@@ -78,6 +78,30 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:25px 0;color:#82
 .table-hint{font-size:11px;color:var(--muted);font-weight:400;margin-left:auto}
 @media(max-width:600px){.table-hint{display:none}}
 
+
+/* Rune encyclopedia */
+.rune-legend{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}
+.rune-legend-chip{display:inline-flex;padding:7px 11px;border:1px solid #476348;border-radius:999px;background:#1a2a1d;color:#cfe5ca;font-size:11px;font-weight:700}
+.rune-legend-chip.space-chip{border-color:#42547d;background:#1b2236;color:#c9d7ff}
+.rune-world-title{font:700 20px 'Space Grotesk';color:#d8ead2;margin:26px 0 14px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.rune-world-title.space-title{color:#c6d3ff;margin-top:38px}
+.rune-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.rune-card{min-width:0;background:linear-gradient(145deg,#1b281e,#121a15);border:1px solid #344637;border-radius:14px;padding:13px;overflow:hidden}
+.rune-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:12px}
+.rune-card-head h3{font:700 17px 'Space Grotesk';margin:0 0 5px;color:#e3efdf}
+.rune-world-tag{font-size:10px;color:#a8c69f}
+.rune-world-tag.space-tag{color:#aebfff}
+.rune-cost{text-align:right;white-space:nowrap;background:#253728;border:1px solid #3c5a40;border-radius:9px;padding:7px 9px}
+.rune-cost small{display:block;color:#9eb39e;font-size:8px;letter-spacing:1px;font-weight:700}
+.rune-cost strong{display:block;color:#b9e8a9;font-size:13px;margin-top:3px}
+.rune-card img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #344238;background:#101510}
+.rune-card-foot{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-top:10px;color:#9eaf9f;font-size:10px}
+.rune-card-foot b{color:#c9ddc4}
+.rune-unknown{font-size:11px;line-height:1.55;color:#d9c99a;background:#2b2619;border:1px solid #51452a;border-radius:8px;padding:9px 10px;margin:10px 0 0}
+.rune-note{margin-top:22px;padding:13px 15px;border:1px solid #40533e;border-radius:10px;background:#19251a;color:#b7c8b3;font-size:12px;line-height:1.6}
+.rune-note code{color:#e2c6a0;background:#2c2b21;padding:2px 4px;border-radius:4px}
+@media(max-width:720px){.rune-grid{grid-template-columns:1fr}.rune-card-head h3{font-size:16px}}
+
 </style></head>
 <body>
 <header class="top">
@@ -146,7 +170,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:25px 0;color:#82
 <div class="system-category">
 <div class="category-heading"><span>✨</span><div><b>Special Systems</b><small>Reference information and collectibles</small></div></div>
 <div class="system-grid">
-<a class="system-tile" href="#runes-gallery"><span>✨</span><b>Runes</b><small>Rune reference and future image gallery</small></a>
+<a class="system-tile" href="#runes-gallery"><span>✨</span><b>Runes</b><small>8 Runes across World 1 and Space</small></a>
 </div></div>
 </section>
 
@@ -182,7 +206,76 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:25px 0;color:#82
 <div class="gear-line"><b>Convert 1K Golden Gears → Diamond Gears</b><p>Boosts: Gears, Energy and Golden Gears.</p></div>
 <div class="gear-line"><b>Convert 1K Diamond Gears → Emerald Gears</b><p>Boosts: Not specified yet.</p></div></section><section class="view-panel" id="factory"><a class="panel-back" href="#systems">← All game systems</a><h2>🏭 Factory — Boosts stack</h2><p>Factory reset requirements, rewards and unlocks.</p><div class="data-table"><table><thead><tr><th>Level</th><th>Reset requirement</th><th>Rewards</th><th>Unlocks</th></tr></thead><tbody><tr><td>2</td><td>250 Gears</td><td>×5 Energy · ×2 Gears</td><td>Machine #2</td></tr><tr><td>3</td><td>75K Gears</td><td>×100 Energy · ×5 Gears · ×5 Plasma</td><td>Machine #3 and Upgrader #2</td></tr><tr><td>4</td><td>1B Gears</td><td>×1K Energy · ×10 Plasma · ×3 Gears</td><td>Machine #4</td></tr><tr><td>5</td><td>10No Gears</td><td>×100 Wood · ×5 Plasma · ×3 Gears</td><td>Machine #5</td></tr><tr><td>6</td><td>25DDe Gears</td><td>×50 Wood · ×25 Energy · ×5 Gears</td><td>—</td></tr><tr><td>7</td><td>1e100 Gears</td><td>×2.5K Energy · ×500 Wood · ×100 Gears</td><td>Mining Layers 7 and 8</td></tr><tr><td>8</td><td>1e120 Gears + 1Qn Diamond Ore (in the Mine)</td><td>×1B Wood</td><td>Coin Tiers 14 and 15</td></tr><tr><td>9</td><td>250 Gears</td><td>Not specified</td><td>Not specified</td></tr><tr><td>10</td><td>250 Gears</td><td>Not specified</td><td>Not specified</td></tr></tbody></table></div></section><section class="view-panel" id="atom"><a class="panel-back" href="#systems">← All game systems</a><h2>⚛️ Atom</h2><div class="wip"><span class="status">WORK IN PROGRESS</span><h3>Atom</h3><p>Atom progression details will be added here when available.</p></div></section>
 <section class="view-panel" id="space"><a class="panel-back" href="#systems">← All game systems</a><h2>🚀 Space</h2><div class="wip"><span class="status">WORK IN PROGRESS</span><h3>Space</h3><p>Space progression details will be added here when available.</p></div></section>
-<section class="view-panel" id="runes-gallery"><a class="panel-back" href="#systems">← All game systems</a><h2>✨ Runes</h2><div class="wip"><span class="status">SEPARATE REFERENCE SECTION</span><h3>Rune gallery</h3><p>Rune information and images will be organized here in a dedicated section. Individual Rune cards can be added as images and verified stats are supplied.</p></div></section><section class="view-panel" id="strategy"><h2>📈 Progression strategy</h2><p>There is no verified universal best route published in this starter guide yet. Use these principles while the community fills in exact numbers:</p>
+<section class="view-panel" id="runes-gallery">
+<a class="panel-back" href="#systems">← All game systems</a>
+<h2>✨ Runes</h2>
+<p class="lead">Browse all eight known Runes, grouped by world. Each card includes the unlock cost and the complete rarity chart supplied by the community.</p>
+<div class="rune-search-index" aria-label="Rune names and unlock costs" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden">
+Plank Rune 10 Planks Common Uncommon Rare Epic Legendary Mythical Divine Supreme.
+Coin Rune 100K Coins Copper Silver Gold Platinum Palladium Osmium Rhodium Iridium Tantalum Adamantium.
+Crystal Rune 10 Crystals Rubble Lodestone Magmite Fossil Voidstone Ironheart Aurum Worldcore Fusion Corestar.
+Gear Rune 10M Gears Cog Piston Turbine Dynamo Reactor Warp Core.
+Elemental Rune 10Sx Atoms Beaker Test Tube Bunsen Burner Centrifuge Particle Accelerator Hadron Collider Antimatter Core.
+Crown Rune 10 Crowns Royal Shard Crown Jewel Regal Sigil Monarch's Seal Eternal Crown.
+Astral Rune 1K Astral Coins Astral Dust Stardust Shard Nebula Core Comet Heart Supernova Singularity.
+Gems Rune 100T Gems Gem Shard Polished Gem Gem Cluster Radiant Gem Prismatic Gem Gemheart.
+</div>
+<div class="rune-legend"><span class="rune-legend-chip">World 1 · 5 Runes</span><span class="rune-legend-chip space-chip">Space · 3 Runes</span></div>
+
+<h3 class="rune-world-title">🌲 World 1</h3>
+<div class="rune-grid">
+<article class="rune-card">
+<div class="rune-card-head"><div><h3>Plank Rune</h3><span class="rune-world-tag">World 1</span></div><div class="rune-cost"><small>UNLOCK COST</small><strong>10 Planks</strong></div></div>
+<img src="assets/plank-rune.jpg" alt="Plank Rune rarity chart: Common, Uncommon, Rare, Epic, Legendary, Mythical, Divine and Supreme, with their bonuses and values" loading="lazy"/>
+<div class="rune-card-foot"><b>8 rarities</b><span>Common → Supreme</span></div>
+</article>
+<article class="rune-card">
+<div class="rune-card-head"><div><h3>Coin Rune</h3><span class="rune-world-tag">World 1</span></div><div class="rune-cost"><small>UNLOCK COST</small><strong>100K Coins</strong></div></div>
+<img src="assets/coin-rune.jpg" alt="Coin Rune rarity chart: Copper, Silver, Gold, Platinum, Palladium, Osmium, Rhodium, Iridium, Tantalum and Adamantium, with bonuses and values" loading="lazy"/>
+<div class="rune-card-foot"><b>10 rarities</b><span>Copper → Adamantium</span></div>
+</article>
+<article class="rune-card">
+<div class="rune-card-head"><div><h3>Crystal Rune</h3><span class="rune-world-tag">World 1</span></div><div class="rune-cost"><small>UNLOCK COST</small><strong>10 Crystals</strong></div></div>
+<img src="assets/crystal-rune.jpg" alt="Crystal Rune rarity chart: Rubble, Lodestone, Magmite, Fossil, Voidstone, Ironheart, Aurum, Worldcore, Fusion and Corestar, with bonuses and values" loading="lazy"/>
+<div class="rune-card-foot"><b>10 rarities</b><span>Rubble → Corestar</span></div>
+</article>
+<article class="rune-card">
+<div class="rune-card-head"><div><h3>Gear Rune</h3><span class="rune-world-tag">World 1</span></div><div class="rune-cost"><small>UNLOCK COST</small><strong>10M Gears</strong></div></div>
+<img src="assets/gear-rune.jpg" alt="Gear Rune rarity chart: Cog, Piston, Turbine, Dynamo, Reactor and Warp Core, with bonuses and values" loading="lazy"/>
+<div class="rune-card-foot"><b>6 rarities</b><span>Cog → Warp Core</span></div>
+<p class="rune-unknown"><b>Unknown maximum:</b> Warp Core Wood requirement. The supplied value is shown in the image; its maximum is not confirmed.</p>
+</article>
+<article class="rune-card">
+<div class="rune-card-head"><div><h3>Elemental Rune</h3><span class="rune-world-tag">World 1</span></div><div class="rune-cost"><small>UNLOCK COST</small><strong>10Sx Atoms</strong></div></div>
+<img src="assets/elemental-rune.jpg" alt="Elemental Rune rarity chart: Beaker, Test Tube, Bunsen Burner, Centrifuge, Particle Accelerator, Hadron Collider and Antimatter Core, with bonuses and values" loading="lazy"/>
+<div class="rune-card-foot"><b>7 rarities</b><span>Beaker → Antimatter Core</span></div>
+<p class="rune-unknown"><b>Unknown maximum:</b> Antimatter Core Wood requirement. The supplied value is shown in the image; its maximum is not confirmed.</p>
+</article>
+</div>
+
+<h3 class="rune-world-title space-title">🚀 Space</h3>
+<div class="rune-grid">
+<article class="rune-card">
+<div class="rune-card-head"><div><h3>Crown Rune</h3><span class="rune-world-tag space-tag">Space</span></div><div class="rune-cost"><small>UNLOCK COST</small><strong>10 Crowns</strong></div></div>
+<img src="assets/crown-rune.jpg" alt="Crown Rune rarity chart: Royal Shard, Crown Jewel, Regal Sigil, Monarch's Seal and Eternal Crown, with bonuses and values" loading="lazy"/>
+<div class="rune-card-foot"><b>5 rarities</b><span>Royal Shard → Eternal Crown</span></div>
+<p class="rune-unknown"><b>Unknown maximum:</b> Eternal Crown Astral Coins requirement. Its maximum is not confirmed.</p>
+</article>
+<article class="rune-card">
+<div class="rune-card-head"><div><h3>Astral Rune</h3><span class="rune-world-tag space-tag">Space</span></div><div class="rune-cost"><small>UNLOCK COST</small><strong>1K Astral Coins</strong></div></div>
+<img src="assets/astral-rune.jpg" alt="Astral Rune rarity chart: Astral Dust, Stardust Shard, Nebula Core, Comet Heart, Supernova and Singularity, with bonuses and values" loading="lazy"/>
+<div class="rune-card-foot"><b>6 rarities</b><span>Astral Dust → Singularity</span></div>
+<p class="rune-unknown"><b>Unknown maximums:</b> Comet Heart Gears; Singularity Gears and Astral Coins. Their maximums are not confirmed.</p>
+</article>
+<article class="rune-card">
+<div class="rune-card-head"><div><h3>Gems Rune</h3><span class="rune-world-tag space-tag">Space</span></div><div class="rune-cost"><small>UNLOCK COST</small><strong>100T Gems</strong></div></div>
+<img src="assets/gems-rune.jpg" alt="Gems Rune rarity chart: Gem Shard, Polished Gem, Gem Cluster, Radiant Gem, Prismatic Gem and Gemheart, with bonuses and values" loading="lazy"/>
+<div class="rune-card-foot"><b>6 rarities</b><span>Gem Shard → Gemheart</span></div>
+<p class="rune-unknown"><b>Unknown maximums:</b> Any stat line in the supplied chart without [MAX]. These values are not confirmed as maximums.</p>
+</article>
+</div>
+<div class="rune-note"><b>Reading the charts:</b> Values marked <code>[MAX]</code> are confirmed maximums in the supplied screenshots. Any value without <code>[MAX]</code> has an unknown maximum and is not assumed to be maxed.</div>
+</section><section class="view-panel" id="strategy"><h2>📈 Progression strategy</h2><p>There is no verified universal best route published in this starter guide yet. Use these principles while the community fills in exact numbers:</p>
 <ul style="color:#b7c4b9;padding-left:22px"><li>Keep your Wood generation moving forward before spending heavily on optional systems.</li><li>Compare upgrade costs against the increase they provide.</li><li>Do not assume every Prestige is immediately beneficial; read its reset details first.</li><li>Re-check Rune bonuses after major upgrades or new unlocks.</li><li>Expect the optimal route to change when the game receives balance updates.</li></ul>
 </section>
 <section class="view-panel" id="codes"><h2>🎟️ Codes</h2><p>Redeem these codes in-game while they are active. Codes may expire or become case-sensitive after updates.</p><h3>Community code</h3><div class="code-row"><code>HADF-2FAE-89M2-67GG</code><button class="copy-btn" data-copy="HADF-2FAE-89M2-67GG">Copy code</button></div><h3 style="margin-top:22px">Other codes</h3><div class="code-row"><code>Release</code><button class="copy-btn" data-copy="Release">Copy code</button></div><div class="code-row"><code>Thanks4Playing</code><button class="copy-btn" data-copy="Thanks4Playing">Copy code</button></div><div class="code-row"><code>Sub2laytnRBX</code><button class="copy-btn" data-copy="Sub2laytnRBX">Copy code</button></div><div class="code-row"><code>UPD1</code><button class="copy-btn" data-copy="UPD1">Copy code</button></div><div class="code-row"><code>MINIUPDATE</code><button class="copy-btn" data-copy="MINIUPDATE">Copy code</button></div><div class="code-row"><code>SPACE</code><button class="copy-btn" data-copy="SPACE">Copy code</button></div></section><section class="view-panel" id="faq"><h2>❔ Frequently asked questions</h2>
